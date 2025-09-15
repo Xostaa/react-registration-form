@@ -11,6 +11,8 @@ Technologies
   3. TypeScript — a statically typed programming language
 
   4. Material UI — a component library for creating beautiful interfaces
+
+  5. Vercel is a cloud platform for deploying and hosting web applications with automatic setup, global CDN, and instant Git deployments.
   
 Installation
 Requirements
@@ -46,7 +48,7 @@ react-registration-form/
 ├── vite.config.ts
 ├── tsconfig.json
 └── package.json
-```
-     
+   ```
+Preview : https://react-registration-form-hazel.vercel.app/     
 
 
