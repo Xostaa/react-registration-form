@@ -1,0 +1,40 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-width: 450px;
+  min-height: 450px;
+}
+
+.title {
+  font-style: normal;
+  text-align: center;
+}
+
+h2 {
+  color: rgb(118, 122, 122);
+}
+
+.inputForm {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+}
+
+.nameContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+input {
+  margin-top: 0.1em;
+  margin-bottom: 0.1em;
+  margin-right: 0.1em;
+  padding: 1em;
+  width: 100%;
+  border: rgb(103, 113, 122) solid 1px;
+  border-radius: none;
+}
+
+.test {
+  font-family: "Zen Kaku Gothic Antique";
+}

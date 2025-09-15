@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+  font-family: "Zen Kaku Gothic Antique";
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  height: 100vb;
+  background-color: rgb(255, 255, 255);
+}
+
